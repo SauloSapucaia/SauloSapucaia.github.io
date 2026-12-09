@@ -46,11 +46,6 @@ Sou **Saulo Sapucaia**, Analista de Dados no **Grupo Évora** (desde Ago/2019) e
 2. **[Concreto Inteligente (FIAP)](https://saulosapucaia.github.io/concreto_inteligente/):** XGBoost (`R² = 0,9229`, `MAE = 3,01 MPa`, `RMSE = 4,80 MPa`), análise VIF + Lei de Abrams, SHAP, Algoritmos Genéticos (DEAP/NSGA-II) e API REST (FastAPI) em produção.
 3. **Projeto Data Science — Ri Happy (2º Ano FIAP):** 🔄 *Em desenvolvimento (2026–2027)* — integrando arquitetura Cloud, ingestão de dados, BI & Analytics e modelagem aplicada a varejo.
 
-### 📱 Aplicativos (idealizados e dirigidos por mim · desenvolvimento assistido por IA)
-12. **[Minha Saúde AI](https://observant-prime-health-pulse.base44.app):** App de saúde e bem-estar (Base44) — treinos, nutrição, acompanhamento com personal e nutricionista, grupos e desafios, coach com IA e assinaturas. Ideia, regras de negócio, modelagem de dados e revisão de segurança/autorização por mim; desenvolvimento assistido por IA (Claude).
-13. **App Notas Fiscais:** App de gestão de notas fiscais, clientes, produtos e lançamentos financeiros (Base44). Ideia e regras de negócio por mim; desenvolvimento assistido por IA.
-14. **[multi-agent-project (Lab IA)](https://github.com/SauloSapucaia/multi-agent-project):** Estrutura local modular em Python para experimentação com arquiteturas multi-agentes (agents, tools, workflows, prompts, knowledge).
-
 ### 🔎 Análise de Dados & Estatística
 4. **[BreathAlert BR (Global Solution 2026)](https://saulosapucaia.github.io/BreathAlert_BR/):** 10 anos de INPE, DATASUS e IBGE nos 27 estados (remoção de sazonalidade, defasagem temporal e teste Mann-Whitney `p = 0,026`).
 5. **[Inteligência Sócio-Econômica dos Municípios Brasileiros](https://saulosapucaia.github.io/Projeto_EDA_Brasil/):** Evolução documentada de EDA + OLS (2024) para K-Means + Random Forest (2026) em 5.570 municípios.
@@ -64,6 +59,11 @@ Sou **Saulo Sapucaia**, Analista de Dados no **Grupo Évora** (desde Ago/2019) e
 9. **Dashboard Financeiro** *(embed interativo + 10 telas)*
 10. **Dashboard Operacional** *(Star Schema, API de feriados em M, embed interativo + 5 telas)*
 11. **Dashboard de Atendimento** *(ETL Python + Power BI, embed interativo + 3 telas)*
+
+### 📱 Aplicativos (idealizados e dirigidos por mim · desenvolvimento assistido por IA)
+12. **[Minha Saúde AI](https://observant-prime-health-pulse.base44.app):** App de saúde e bem-estar (Base44) — treinos, nutrição, acompanhamento com personal e nutricionista, grupos e desafios, coach com IA e assinaturas. Ideia, regras de negócio, modelagem de dados e revisão de segurança/autorização por mim; desenvolvimento assistido por IA (Claude).
+13. **App Notas Fiscais:** App de gestão de notas fiscais, clientes, produtos e lançamentos financeiros (Base44). Ideia e regras de negócio por mim; desenvolvimento assistido por IA.
+14. **[multi-agent-project (Lab IA)](https://github.com/SauloSapucaia/multi-agent-project):** Estrutura local modular em Python para experimentação com arquiteturas multi-agentes (agents, tools, workflows, prompts, knowledge).
 
 ---
 
