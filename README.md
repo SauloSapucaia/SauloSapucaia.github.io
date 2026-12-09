@@ -1,6 +1,6 @@
 # 📊 Portfólio — Saulo Sapucaia | Dados, Cloud & Machine Learning
 
-Repositório oficial do meu portfólio online, estruturado para apresentar minha **evolução histórica em dados (2019–2027)**, minha **jornada acadêmica em Data Science & Big Data na FIAP** e **10+ estudos de caso** abrangendo **Business Intelligence**, **Análise de Dados**, **Engenharia Cloud / RPA** e **Machine Learning em Produção**.
+Repositório oficial do meu portfólio online, estruturado para apresentar minha **evolução histórica em dados (2019–2027)**, minha **jornada acadêmica em Data Science & Big Data na FIAP** e **14 estudos de caso** abrangendo **Business Intelligence**, **Análise de Dados**, **Engenharia Cloud / RPA**, **Machine Learning em Produção** e **Aplicativos**.
 
 🌐 **Acesse online:** [saulosapucaia.github.io](https://saulosapucaia.github.io/)
 
@@ -45,7 +45,11 @@ Sou **Saulo Sapucaia**, Analista de Dados no **Grupo Évora** (desde Ago/2019) e
 1. **[Motor Sentinela V3.0 — Auditoria Preditiva FIDC (Núclea)](https://saulosapucaia.github.io/Sentinela-FIDC/):** 🏆 *Finalizado e reconhecido como um dos melhores projetos da turma do 1º Ano na FIAP (Enterprise Challenge).* Deep EDA + Motor de +15 regras + Ensemble Isolation Forest/LOF com contamination adaptativo + XAI + dashboard executivo client-side (7.118 boletos · 924 críticos bloqueados · R$ 87,8 Mi preservados · 49,1% seguros).
 2. **[Concreto Inteligente (FIAP)](https://saulosapucaia.github.io/concreto_inteligente/):** XGBoost (`R² = 0,9229`, `MAE = 3,01 MPa`, `RMSE = 4,80 MPa`), análise VIF + Lei de Abrams, SHAP, Algoritmos Genéticos (DEAP/NSGA-II) e API REST (FastAPI) em produção.
 3. **Projeto Data Science — Ri Happy (2º Ano FIAP):** 🔄 *Em desenvolvimento (2026–2027)* — integrando arquitetura Cloud, ingestão de dados, BI & Analytics e modelagem aplicada a varejo.
-4. **[multi-agent-project (Lab IA)](https://github.com/SauloSapucaia/multi-agent-project):** Estrutura local modular em Python para experimentação com arquiteturas multi-agentes.
+
+### 📱 Aplicativos (idealizados e dirigidos por mim · desenvolvimento assistido por IA)
+12. **[Minha Saúde AI](https://observant-prime-health-pulse.base44.app):** App de saúde e bem-estar (Base44) — treinos, nutrição, acompanhamento com personal e nutricionista, grupos e desafios, coach com IA e assinaturas. Ideia, regras de negócio, modelagem de dados e revisão de segurança/autorização por mim; desenvolvimento assistido por IA (Claude).
+13. **App Notas Fiscais:** App de gestão de notas fiscais, clientes, produtos e lançamentos financeiros (Base44). Ideia e regras de negócio por mim; desenvolvimento assistido por IA.
+14. **[multi-agent-project (Lab IA)](https://github.com/SauloSapucaia/multi-agent-project):** Estrutura local modular em Python para experimentação com arquiteturas multi-agentes (agents, tools, workflows, prompts, knowledge).
 
 ### 🔎 Análise de Dados & Estatística
 4. **[BreathAlert BR (Global Solution 2026)](https://saulosapucaia.github.io/BreathAlert_BR/):** 10 anos de INPE, DATASUS e IBGE nos 27 estados (remoção de sazonalidade, defasagem temporal e teste Mann-Whitney `p = 0,026`).

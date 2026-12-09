@@ -9,14 +9,14 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Saulo Sapucaia" />
     <meta property="og:title" content="Saulo Sapucaia — Analista de Dados, Cloud & Ciência de Dados" />
-    <meta property="og:description" content="Evolução histórica (2019–2027) e 11 projetos: BI, engenharia de dados (Microsoft Fabric & RPA), análise de dados e machine learning em produção." />
+    <meta property="og:description" content="Evolução histórica (2019–2027) e 14 projetos: BI, engenharia de dados (Microsoft Fabric & RPA), análise de dados, machine learning em produção e aplicativos." />
     <meta property="og:url" content="https://saulosapucaia.github.io/" />
     <meta property="og:image" content="https://saulosapucaia.github.io/dash_fin/dash_fin_1.jpg" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="Saulo Sapucaia — Analista de Dados, Cloud & Ciência de Dados" />
-    <meta name="twitter:description" content="Evolução histórica (2019–2027) e 11 projetos: BI, engenharia de dados, análise de dados e machine learning." />
+    <meta name="twitter:description" content="Evolução histórica (2019–2027) e 14 projetos: BI, engenharia de dados, análise de dados, machine learning e aplicativos." />
     <meta name="twitter:image" content="https://saulosapucaia.github.io/dash_fin/dash_fin_1.jpg" />
 
     <script src="https://cdn.tailwindcss.com"></script>
@@ -148,7 +148,7 @@
                     <p class="text-lg text-gray-600 dark:text-gray-400 mb-6 leading-relaxed">
                         Focado em extrair inteligência de dados, atuo há mais de <strong>7 anos no Grupo Évora</strong> otimizando processos, automatizando pipelines em nuvem e monitorando KPIs. Atualmente curso o <strong>2º ano de Data Science e Big Data na FIAP</strong>, unindo prática corporativa com engenharia de dados, estatística e técnicas avançadas de Machine Learning.
                     </p>
-                    <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 text-center mt-2">
+                    <div class="grid grid-cols-2 lg:grid-cols-5 gap-4 text-center mt-2">
                         <button onclick="goToProjectCategory('bi')" class="p-4 bg-blue-50 dark:bg-gray-800 rounded-lg border border-blue-100 dark:border-gray-700 shadow-sm hover:shadow-md hover:border-blue-400 transition cursor-pointer">
                             <span class="block font-bold text-blue-700 dark:text-blue-400 text-2xl">15+</span>
                             <span class="text-xs font-bold text-gray-600 dark:text-gray-300 uppercase tracking-wide mt-1 block">Projetos BI</span>
@@ -164,6 +164,10 @@
                         <button onclick="goToProjectCategory('datascience')" class="p-4 bg-blue-50 dark:bg-gray-800 rounded-lg border border-blue-100 dark:border-gray-700 shadow-sm hover:shadow-md hover:border-purple-400 transition cursor-pointer">
                             <span class="block font-bold text-purple-600 dark:text-purple-400 text-2xl">3</span>
                             <span class="text-xs font-bold text-gray-600 dark:text-gray-300 uppercase tracking-wide mt-1 block">Ciência de Dados</span>
+                        </button>
+                        <button onclick="goToProjectCategory('aplicativos')" class="p-4 bg-blue-50 dark:bg-gray-800 rounded-lg border border-blue-100 dark:border-gray-700 shadow-sm hover:shadow-md hover:border-teal-400 transition cursor-pointer">
+                            <span class="block font-bold text-teal-600 dark:text-teal-400 text-2xl">3</span>
+                            <span class="text-xs font-bold text-gray-600 dark:text-gray-300 uppercase tracking-wide mt-1 block">Aplicativos</span>
                         </button>
                     </div>
                 </div>
@@ -185,6 +189,9 @@
                 </button>
                 <button id="btn-datascience" onclick="showCategory('datascience')" class="bg-gray-200 text-gray-700 dark:bg-gray-700 dark:text-gray-300 font-bold py-2 px-6 rounded-full shadow-md hover:bg-gray-300 dark:hover:bg-gray-600 transition duration-300 flex items-center">
                     <i class="fas fa-brain mr-2"></i> Ciência de Dados (3)
+                </button>
+                <button id="btn-aplicativos" onclick="showCategory('aplicativos')" class="bg-gray-200 text-gray-700 dark:bg-gray-700 dark:text-gray-300 font-bold py-2 px-6 rounded-full shadow-md hover:bg-gray-300 dark:hover:bg-gray-600 transition duration-300 flex items-center">
+                    <i class="fas fa-mobile-alt mr-2"></i> Aplicativos (3)
                 </button>
             </div>
             
@@ -763,6 +770,141 @@
                     </div>
                 </div>
                 </div>
+
+            <div id="category-aplicativos" class="space-y-10 hidden">
+                <div class="mb-2 p-4 bg-teal-50 dark:bg-teal-900/30 border-l-4 border-teal-500 rounded-r-lg">
+                    <p class="text-sm text-teal-800 dark:text-teal-200">
+                        <strong><i class="fas fa-robot mr-2"></i>Sobre estes aplicativos:</strong> produtos idealizados e dirigidos por mim — ideia, regras de negócio, modelagem dos dados e validação de cada entrega. O desenvolvimento foi assistido por IA (Claude / Base44), sem código escrito à mão por mim.
+                    </p>
+                </div>
+
+                <div class="bg-white dark:bg-darkCard rounded-lg shadow-lg overflow-hidden border dark:border-gray-700">
+                    <div class="p-6 md:p-8">
+                        <div class="md:flex md:items-start md:gap-8">
+                            <div class="w-full md:w-1/4 project-image-container mb-4 md:mb-0 flex justify-center items-center bg-gray-100 dark:bg-gray-800 rounded-lg min-h-[200px]">
+                                <i class="fas fa-heart-pulse text-6xl text-teal-500"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-wrap items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-900 dark:text-white">Minha Saúde AI — App de Saúde e Bem-estar</h3>
+                                    <span class="bg-teal-100 text-teal-800 text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider border border-teal-200">
+                                        <i class="fas fa-robot mr-1"></i> Desenvolvido com IA
+                                    </span>
+                                </div>
+                                <p class="text-gray-600 dark:text-gray-400 mb-4">Aplicativo completo de saúde: treinos, nutrição, acompanhamento com personal e nutricionista, grupos e desafios, coach com IA e assinaturas. Idealizado e dirigido por mim, com as regras de negócio e a validação de cada entrega sob minha responsabilidade.</p>
+                                <div class="flex flex-wrap gap-2 mb-6">
+                                    <span class="bg-teal-100 text-teal-800 text-sm font-medium px-3 py-1 rounded-full">Base44</span>
+                                    <span class="bg-gray-200 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">React</span>
+                                    <span class="bg-gray-200 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Coach IA</span>
+                                    <span class="bg-gray-200 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Assinaturas</span>
+                                    <span class="bg-gray-200 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">LGPD</span>
+                                </div>
+                                <button onclick="toggleCaseStudy('case12', this)" class="font-bold text-teal-600 dark:text-teal-400 hover:text-teal-800 transition duration-300">Ver detalhes <i class="fas fa-chevron-down ml-1 transform transition-transform"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="case12" class="case-study-content bg-gray-50 dark:bg-gray-800 border-t dark:border-gray-700">
+                        <div class="p-6 md:p-8 case-study-details dark:text-gray-300">
+                            <h4>O que o app faz</h4>
+                            <p>Plataforma para alunos, personais e nutricionistas: planos de treino e refeições, check-ins de hidratação e medidas, grupos com ranking e metas coletivas, conquistas, coach com IA e gestão de assinaturas e cobrança.</p>
+                            <h4>O que eu fiz</h4>
+                            <ul class="list-disc list-inside mt-2 space-y-1">
+                                <li><strong>Ideia e produto:</strong> concepção do app, definição das funcionalidades e das regras de negócio (vínculos aluno–profissional, convites, grupos, cobrança).</li>
+                                <li><strong>Dados e privacidade:</strong> modelagem das entidades, regras de acesso por perfil e matriz LGPD para exclusão de conta e dados de saúde.</li>
+                                <li><strong>Qualidade e segurança:</strong> revisão contínua de cada entrega — autorização, segredos (cofre criptografado), webhooks de pagamento e regressões — antes de qualquer publicação.</li>
+                            </ul>
+                            <h4>Como foi construído</h4>
+                            <p>Desenvolvimento assistido por IA (Claude, sobre a plataforma Base44), dirigido por mim em lotes revisados um a um. O código não foi escrito à mão por mim — meu trabalho foi especificar, revisar e validar.</p>
+                            <div class="flex flex-wrap gap-4 mt-6">
+                                <a href="https://observant-prime-health-pulse.base44.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center bg-teal-600 text-white font-bold py-2 px-6 rounded hover:bg-teal-700 transition duration-300 shadow-md">
+                                    Acessar o App <i class="fas fa-external-link-alt ml-2"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-darkCard rounded-lg shadow-lg overflow-hidden border dark:border-gray-700">
+                    <div class="p-6 md:p-8">
+                        <div class="md:flex md:items-start md:gap-8">
+                            <div class="w-full md:w-1/4 project-image-container mb-4 md:mb-0 flex justify-center items-center bg-gray-100 dark:bg-gray-800 rounded-lg min-h-[200px]">
+                                <i class="fas fa-file-invoice-dollar text-6xl text-teal-500"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-wrap items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-900 dark:text-white">App Notas Fiscais — Gestão Fiscal e Financeira</h3>
+                                    <span class="bg-teal-100 text-teal-800 text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider border border-teal-200">
+                                        <i class="fas fa-robot mr-1"></i> Desenvolvido com IA
+                                    </span>
+                                </div>
+                                <p class="text-gray-600 dark:text-gray-400 mb-4">Aplicativo de gestão de notas fiscais, clientes, produtos e lançamentos financeiros. Idealizado e dirigido por mim, com as regras de negócio definidas e validadas por mim.</p>
+                                <div class="flex flex-wrap gap-2 mb-6">
+                                    <span class="bg-teal-100 text-teal-800 text-sm font-medium px-3 py-1 rounded-full">Base44</span>
+                                    <span class="bg-gray-200 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">React</span>
+                                    <span class="bg-gray-200 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">JavaScript</span>
+                                    <span class="bg-gray-200 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Gestão Financeira</span>
+                                </div>
+                                <button onclick="toggleCaseStudy('case13', this)" class="font-bold text-teal-600 dark:text-teal-400 hover:text-teal-800 transition duration-300">Ver detalhes <i class="fas fa-chevron-down ml-1 transform transition-transform"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="case13" class="case-study-content bg-gray-50 dark:bg-gray-800 border-t dark:border-gray-700">
+                        <div class="p-6 md:p-8 case-study-details dark:text-gray-300">
+                            <h4>O que o app faz</h4>
+                            <p>Gestão de notas fiscais, cadastro de clientes e produtos e lançamentos financeiros, organizando a rotina fiscal e financeira em um só lugar.</p>
+                            <h4>O que eu fiz</h4>
+                            <ul class="list-disc list-inside mt-2 space-y-1">
+                                <li><strong>Ideia e produto:</strong> concepção do app e definição das funcionalidades e das regras de negócio.</li>
+                                <li><strong>Validação:</strong> revisão e validação de cada entrega antes de publicar.</li>
+                            </ul>
+                            <h4>Como foi construído</h4>
+                            <p>Desenvolvimento assistido por IA (Base44), dirigido por mim. O código não foi escrito à mão por mim — meu trabalho foi especificar, revisar e validar.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white dark:bg-darkCard rounded-lg shadow-lg overflow-hidden border dark:border-gray-700">
+                    <div class="p-6 md:p-8">
+                        <div class="md:flex md:items-start md:gap-8">
+                            <div class="w-full md:w-1/4 project-image-container mb-4 md:mb-0 flex justify-center items-center bg-gray-100 dark:bg-gray-800 rounded-lg min-h-[200px]">
+                                <i class="fas fa-robot text-6xl text-teal-500"></i>
+                            </div>
+                            <div class="flex-1">
+                                <div class="flex flex-wrap items-center gap-2 mb-2">
+                                    <h3 class="text-xl font-bold text-gray-900 dark:text-white">Escritório de Agentes — Multi-Agent Project</h3>
+                                    <span class="bg-teal-100 text-teal-800 text-[10px] font-bold px-2 py-1 rounded uppercase tracking-wider border border-teal-200">
+                                        <i class="fas fa-flask mr-1"></i> Lab IA
+                                    </span>
+                                </div>
+                                <p class="text-gray-600 dark:text-gray-400 mb-4">Estrutura local e modular em Python para executar agentes de IA: manifests por agente, ferramentas, workflows, prompts e base de conhecimento. Meu laboratório para experimentar arquiteturas multi-agentes.</p>
+                                <div class="flex flex-wrap gap-2 mb-6">
+                                    <span class="bg-teal-100 text-teal-800 text-sm font-medium px-3 py-1 rounded-full">Python</span>
+                                    <span class="bg-gray-200 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Multi-Agentes</span>
+                                    <span class="bg-gray-200 text-gray-800 text-sm font-medium px-3 py-1 rounded-full">Automação</span>
+                                </div>
+                                <button onclick="toggleCaseStudy('case14', this)" class="font-bold text-teal-600 dark:text-teal-400 hover:text-teal-800 transition duration-300">Ver detalhes <i class="fas fa-chevron-down ml-1 transform transition-transform"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div id="case14" class="case-study-content bg-gray-50 dark:bg-gray-800 border-t dark:border-gray-700">
+                        <div class="p-6 md:p-8 case-study-details dark:text-gray-300">
+                            <h4>Estrutura do projeto</h4>
+                            <ul class="list-disc list-inside mt-2 space-y-1">
+                                <li><strong>agents/:</strong> pastas individuais por agente, com seus manifests.</li>
+                                <li><strong>tools/, workflows/, prompts/, knowledge/:</strong> ferramentas, fluxos, prompts e base de conhecimento compartilhados.</li>
+                                <li><strong>config/, tests/, docs/:</strong> configuração, testes e documentação.</li>
+                            </ul>
+                            <h4>Como rodar</h4>
+                            <p>Python 3.10+, ambiente virtual, <code>pip install -r requirements.txt</code> e <code>python runner.py</code>.</p>
+                            <div class="flex flex-wrap gap-4 mt-6">
+                                <a href="https://github.com/SauloSapucaia/multi-agent-project" target="_blank" rel="noopener noreferrer" class="inline-flex items-center bg-gray-900 dark:bg-gray-700 text-white font-bold py-2 px-6 rounded hover:bg-black transition duration-300 shadow-md">
+                                    <i class="fab fa-github mr-2"></i> Ver Repositório no GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
         </section>
 
@@ -1512,11 +1654,13 @@
             const analiseContainer = document.getElementById('category-analise');
             const engenhariaContainer = document.getElementById('category-engenharia');
             const dsContainer = document.getElementById('category-datascience');
+            const appsContainer = document.getElementById('category-aplicativos');
             
             const btnBi = document.getElementById('btn-bi');
             const btnAnalise = document.getElementById('btn-analise');
             const btnEngenharia = document.getElementById('btn-engenharia');
             const btnDs = document.getElementById('btn-datascience');
+            const btnApps = document.getElementById('btn-aplicativos');
 
             // Classe base inativa (Cinza)
             const inactiveClass = "bg-gray-200 text-gray-700 dark:bg-gray-700 dark:text-gray-300 font-bold py-2 px-6 rounded-full shadow-md hover:bg-gray-300 dark:hover:bg-gray-600 transition duration-300 flex items-center";
@@ -1526,18 +1670,21 @@
             const activeAnalise = "bg-orange-600 text-white font-bold py-2 px-6 rounded-full shadow-md transition duration-300 flex items-center"; // Laranja
             const activeEngenharia = "bg-green-600 text-white font-bold py-2 px-6 rounded-full shadow-md transition duration-300 flex items-center"; // Verde
             const activeDs = "bg-purple-600 text-white font-bold py-2 px-6 rounded-full shadow-md transition duration-300 flex items-center"; // Roxo
+            const activeApps = "bg-teal-600 text-white font-bold py-2 px-6 rounded-full shadow-md transition duration-300 flex items-center"; // Verde-água
 
             // Esconde todos os containers
             if(biContainer) biContainer.classList.add('hidden');
             if(analiseContainer) analiseContainer.classList.add('hidden');
             if(engenhariaContainer) engenhariaContainer.classList.add('hidden');
             if(dsContainer) dsContainer.classList.add('hidden');
+            if(appsContainer) appsContainer.classList.add('hidden');
             
             // Reseta todos os botões para a cor inativa (cinza)
             if(btnBi) btnBi.className = inactiveClass;
             if(btnAnalise) btnAnalise.className = inactiveClass;
             if(btnEngenharia) btnEngenharia.className = inactiveClass;
             if(btnDs) btnDs.className = inactiveClass;
+            if(btnApps) btnApps.className = inactiveClass;
 
             // Ativa o container e o botão com a cor correta
             if (category === 'bi' && biContainer) {
@@ -1552,6 +1699,9 @@
             } else if (category === 'datascience' && dsContainer) {
                 dsContainer.classList.remove('hidden');
                 btnDs.className = activeDs;
+            } else if (category === 'aplicativos' && appsContainer) {
+                appsContainer.classList.remove('hidden');
+                btnApps.className = activeApps;
             }
         }
 
